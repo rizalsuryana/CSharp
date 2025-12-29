@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/s1lverfox/1/BE/C#/Fundamental Rider/ConsoleApp1/ConsoleApp1/ConsoleApp1.csproj": {}
+    "/home/s1lverfox/1/BE/C#/Fundamental Vscode/Fundamental/ConsoleApp1/ConsoleApp1.csproj": {}
   },
   "projects": {
-    "/home/s1lverfox/1/BE/C#/Fundamental Rider/ConsoleApp1/ConsoleApp1/ConsoleApp1.csproj": {
+    "/home/s1lverfox/1/BE/C#/Fundamental Vscode/Fundamental/ConsoleApp1/ConsoleApp1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/s1lverfox/1/BE/C#/Fundamental Rider/ConsoleApp1/ConsoleApp1/ConsoleApp1.csproj",
+        "projectUniqueName": "/home/s1lverfox/1/BE/C#/Fundamental Vscode/Fundamental/ConsoleApp1/ConsoleApp1.csproj",
         "projectName": "ConsoleApp1",
-        "projectPath": "/home/s1lverfox/1/BE/C#/Fundamental Rider/ConsoleApp1/ConsoleApp1/ConsoleApp1.csproj",
+        "projectPath": "/home/s1lverfox/1/BE/C#/Fundamental Vscode/Fundamental/ConsoleApp1/ConsoleApp1.csproj",
         "packagesPath": "/home/s1lverfox/.nuget/packages/",
-        "outputPath": "/home/s1lverfox/1/BE/C#/Fundamental Rider/ConsoleApp1/ConsoleApp1/obj/",
+        "outputPath": "/home/s1lverfox/1/BE/C#/Fundamental Vscode/Fundamental/ConsoleApp1/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/s1lverfox/.nuget/NuGet/NuGet.Config"
